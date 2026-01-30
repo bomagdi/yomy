@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Yomna!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Pacifico&family=Amiri:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <audio id="bgMusic" loop>
+      <source src="music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- START SCREEN -->
+    <div id="start-overlay">
+      <h1
+        dir="auto"
+        class="text-3xl font-bold mb-4 text-yellow-400"
+        style="font-family: 'Pacifico', cursive"
+      >
+        For My Love, Yomna
+      </h1>
+      <button class="start-btn" onclick="startExperience()">
+        اضغطي هنا لبدء العرض ❤️
+      </button>
+    </div>
+
+    <!-- INTRO SEQUENCE -->
+    <div id="intro-sequence" class="intro-container">
+      <div id="slide1" dir="auto" class="fade-element active text-4xl font-light">
+        You are not just my wife...
+      </div>
+
+      <div id="slide2" dir="auto" class="fade-element text-5xl font-bold">
+        Happy Birthday, <br />
+        Yomna!
+      </div>
+
+      <div id="slide3" class="fade-element">
+        <div class="whatsapp-screen">
+          <div class="wa-header">
+            <img
+              src="avatar.jpg"
+              class="wa-avatar"
+              onerror="this.src='https://cdn-icons-png.flaticon.com/512/4140/4140048.png'"
+            />
+            <div class="text-left">
+              <div class="font-bold text-sm">Yomy ❤️</div>
+              <div class="text-xs opacity-80">online</div>
+            </div>
+          </div>
+          <div class="wa-chat-body">
+            <div class="wa-bubble" dir="auto" id="wa1">
+              you are my best friend and my greatest blessing ✨
+            </div>
+            <div class="wa-bubble" dir="auto" id="wa2">
+              Thank you for always believing in me..
+            </div>
+            <div class="wa-bubble" dir="auto" id="wa3">
+              you are the most wonderful partner I could ask for 💍
+            </div>
+            <div class="wa-bubble" dir="auto" id="wa4">
+              and the perfect mother to our little Roka 👶
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="slide4" dir="auto" class="fade-element text-3xl leading-relaxed px-4">
+        You make our life beautiful,
+      </div>
+
+      <div id="slide5" dir="auto" class="fade-element text-3xl font-bold">
+        Because, You are Special :)
+      </div>
+
+      <div id="slide6" class="fade-element flex-col items-center">
+        <div class="photo-reveal-container">
+          <div id="finalPhoto" class="blurry-layer"></div>
+        </div>
+        <div id="finalText" dir="auto" class="final-intro-text">
+          Happy Birthday My Love!
+        </div>
+      </div>
+    </div>
+
+    <!-- CAKE PAGE -->
+    <div
+      id="cake-page"
+      class="flex flex-col items-center justify-center min-h-screen text-center px-4"
+    >
+      <h2 id="instruction" dir="auto" class="text-2xl md:text-3xl mb-10 text-yellow-100">
+        انفخي على الشمعة 🎤💨
+      </h2>
+
+      <div class="cake-container">
+        <div class="cake">
+          <div class="plate"></div>
+          <div class="layer layer-bottom"></div>
+          <div class="layer layer-middle"></div>
+          <div class="layer layer-top"></div>
+          <div class="icing"></div>
+
+          <div class="candle">
+            <div id="flame" class="flame"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="message" class="hidden-message mt-16">
+        <h1
+          dir="auto"
+          class="text-5xl md:text-7xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-pink-500 mb-6"
+          style="font-family: 'Pacifico', cursive"
+        >
+          Happy Birthday!
+        </h1>
+        <p
+          dir="auto"
+          class="text-xl md:text-2xl text-gray-200 max-w-lg mx-auto leading-relaxed"
+        >
+          كل عام وأنتِ حبيبتي. أتمنى لك عام يشبه بياض قلبك. <br />
+          بحبك يا يمنتي ❤️
+        </p>
+      </div>
+
+      <button
+        id="manualBtn"
+        onclick="blowOut()"
+        class="mt-12 text-gray-500 text-sm underline opacity-50 hover:opacity-100 transition"
+      >
+        (أو اضغطي هنا لإطفاء الشمعة)
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
